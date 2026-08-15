@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>そこそこ細かい地雷チェックシート</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-panel">
+      <div class="top-panel-inner">
+        <h1>そこそこ細かい地雷チェックシート</h1>
+
+        <p class="privacy-note">
+          かみあくにこ陣のために作ったものです。くらげダイス様のチエックシートを使用して、野蛮人が作成しました。それ以外の用途では使用しないでください。回答はどこにも送信されません。このページ内だけで保持され、「結果画像を出力」からPNG保存できます。
+        </p>
+
+        <div class="name-fields">
+          <label>
+            <span>回答者名</span>
+            <input
+              id="respondentName"
+              type="text"
+              maxlength="40"
+              placeholder="例：や"
+              autocomplete="off"
+            >
+          </label>
+
+          <label>
+            <span>PC名</span>
+            <input
+              id="pcName"
+              type="text"
+              maxlength="40"
+              placeholder="例：らんらん"
+              autocomplete="off"
+            >
+          </label>
+        </div>
+
+        <div class="status-and-buttons">
+          <div class="status-area">
+            <div class="status-box">
+              <span class="status-label">回答済み</span>
+              <strong id="answeredCount">0 / 0</strong>
+            </div>
+
+            <div class="status-box warning">
+              <span class="status-label">未選択</span>
+              <strong id="unansweredCount">0</strong>
+            </div>
+          </div>
+
+          <div class="action-area">
+            <button id="exportButton" class="main-button" type="button">
+              結果画像を出力
+            </button>
+
+            <button id="resetButton" class="sub-button" type="button">
+              すべてリセット
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="pages-area">
+      <div id="pagesContainer"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
